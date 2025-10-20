@@ -1,5 +1,5 @@
  <!--
-**420Avila/420Avila** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**420avila/420avila** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
@@ -45,7 +45,7 @@ Here are some ideas to get you started:
   <img width="15%" src="https://www.vectorlogo.zone/logos/debian/debian-ar21.svg" />
   <img width="15%" src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-ar21.svg" />
   
-  <!--<img width="5%" src="https://github.com/420Avila/420Avila/blob/main/Recursos/image(1).png" />-->
+  <!--<img width="5%" src="https://github.com/By420avila/By420avila/blob/main/Recursos/image(1).png" />-->
   <!--
   <img width="15%" src="https://www.vectorlogo.zone/logos/vim/vim-ar21.svg" />
   -->
@@ -55,8 +55,8 @@ Here are some ideas to get you started:
  <!-- uotro -->
  
 <div align="center">
-  <a href="https://github.com/420Avila">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=420Avila&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
+  <a href="https://github.com/By420avila">
+  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=By420avila&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
   <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=420Avila&layout=compact&langs_count=7&theme=radical"/>
 </div>
 <div align ="center"><br>
@@ -80,7 +80,7 @@ Here are some ideas to get you started:
   <a href = " "><img src="https://img.shields.io/badge/-Twitter-%23333?style=for-the-badge&logo=Twitter&logoColor=white" target="_blank"></a>
   <a href="https://www.linkedin.com" target="_blank"></a> 
  
-  ![Snake animation](https://github.com/420Avila/420Avila/blob/output/github-contribution-grid-snake.svg)
+  ![Snake animation](https://github.com/By420avila/By420avila/blob/output/github-contribution-grid-snake.svg)
  
 </div>
 </body>
